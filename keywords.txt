@@ -1,0 +1,12 @@
+# Twitter Keyword Monitor — Keywords List
+# একলাইনে একটি কীওয়ার্ড লিখুন
+# # দিয়ে শুরু হওয়া লাইন comment হিসেবে ignore হবে
+
+# ─── উদাহরণ কীওয়ার্ড ───
+bitcoin price
+ethereum 2024
+#ChatGPT
+AI tools
+make money online
+
+# ─── আপনার কীওয়ার্ড এখানে যোগ করুন ───
